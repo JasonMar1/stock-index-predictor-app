@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.26.0
+torch>=2.2.0
+yfinance>=0.2.38
+scikit-learn>=1.4.0
+plotly>=5.20.0
+python-dateutil>=2.9.0
